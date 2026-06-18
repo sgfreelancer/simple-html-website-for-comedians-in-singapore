@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Comedians Hub</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f4f4;
+        color:#333;
+    }
+
+    header{
+        background:#ff6b35;
+        color:white;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    nav{
+        background:#222;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    .hero{
+        text-align:center;
+        padding:60px 20px;
+        background:white;
+    }
+
+    .hero h2{
+        font-size:2rem;
+        margin-bottom:15px;
+    }
+
+    .hero p{
+        max-width:700px;
+        margin:auto;
+        line-height:1.6;
+    }
+
+    .comedians{
+        padding:50px 20px;
+        max-width:1200px;
+        margin:auto;
+    }
+
+    .section-title{
+        text-align:center;
+        margin-bottom:30px;
+    }
+
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:white;
+        border-radius:10px;
+        overflow:hidden;
+        box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .card img{
+        width:100%;
+        height:220px;
+        object-fit:cover;
+    }
+
+    .card-content{
+        padding:20px;
+    }
+
+    .card h3{
+        margin-bottom:10px;
+        color:#ff6b35;
+    }
+
+    .events{
+        background:white;
+        padding:50px 20px;
+        text-align:center;
+    }
+
+    footer{
+        background:#222;
+        color:white;
+        text-align:center;
+        padding:20px;
+    }
+
+    .btn{
+        display:inline-block;
+        background:#ff6b35;
+        color:white;
+        padding:12px 25px;
+        text-decoration:none;
+        border-radius:5px;
+        margin-top:15px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Singapore Comedians Hub</h1>
+    <p>Discover Stand-Up Comedians, Comedy Events & Entertainment Talent in Singapore</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Comedians</a>
+    <a href="#">Events</a>
+    <a href="#">Book Talent</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Laugh Out Loud with Singapore's Best Comedians</h2>
+    <p>
+        Explore a vibrant community of stand-up comedians, comedy performers,
+        hosts, and entertainers across Singapore. Find talents for corporate
+        events, private parties, festivals, and live comedy nights.
+    </p>
+    <a href="#" class="btn">Explore Comedians</a>
+</section>
+
+<section class="comedians">
+    <h2 class="section-title">Featured Comedians</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Comedian">
+            <div class="card-content">
+                <h3>Alex Tan</h3>
+                <p>Known for observational comedy and hilarious takes on everyday Singapore life.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Comedian">
+            <div class="card-content">
+                <h3>Michelle Lee</h3>
+                <p>Popular performer specializing in corporate entertainment and improv comedy.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="Comedian">
+            <div class="card-content">
+                <h3>Daniel Wong</h3>
+                <p>Energetic stand-up comic delivering relatable jokes and audience interaction.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="events">
+    <h2>Upcoming Comedy Shows</h2>
+    <p>
+        Stay updated with open mic nights, stand-up specials,
+        comedy festivals, and live performances happening across Singapore.
+    </p>
+    <a href="#" class="btn">View Events</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Singapore Comedians Hub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
